@@ -1,4 +1,4 @@
-# Source code building
+# Building the source code
 
 To build the source code on any platform, you need .net 6.0 SDK and .net 6.0 runtime installed. Follow the below process based on your operating system.
 
@@ -12,7 +12,7 @@ To build the source code on any platform, you need .net 6.0 SDK and .net 6.0 run
 
 ## Building
 
-For building the source code in any platform, you just need to type the below commands
+For building the source code in any platform, you just need to type the below commands \
 First: 
 ```
 [ Go into the CutCode.CrossPlatform directory ]
