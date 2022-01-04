@@ -13,15 +13,15 @@ To build the source code on any platform, you need .net 6.0 SDK and .net 6.0 run
 ## Building
 
 For building the source code in any platform, you just need to type the below commands \
-First: 
+First
 ```
 [ Go into the CutCode.CrossPlatform directory ]
 ```
-Second: 
+Second
 ```
 dotnet build
 ```
-or
+Then
 ```
 dotnet run
 ```
